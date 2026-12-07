@@ -61,7 +61,7 @@ FOOT = """<footer class="foot"><div class="foot-in">
     <a href="/terms">Terms</a>
     <a class="wide" href="/delete-account">Delete your account</a>
   </nav>
-  <div class="made"><span>&copy; 2026 ribby.dev LLC</span><a href="mailto:support@playnordant.com">support@playnordant.com</a></div>
+  <div class="made"><span>&copy; 2026 <a href="https://ribby.dev">ribby.dev LLC</a></span><a href="mailto:support@playnordant.com">support@playnordant.com</a></div>
 </div></footer>
 </body>
 </html>
