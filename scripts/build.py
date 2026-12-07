@@ -109,7 +109,7 @@ page("index.html", "Nordant", "Nordant is a tactical 5v5 shooter played as a spo
 </section>
 
 <section class="section">
-  {section_head("Season pass · coming soon", "Season 1: First Ice")}
+  {section_head("Season pass · on now", "Season 1: First Ice")}
   <img class="art" src="/assets/art/season-1.jpg" alt="Season 1 pass, First Ice: the Fillet Knife at tier 50, the Timberwolf at 35, the Muskie at 30, the Skipstone at 15" loading="lazy" width="1920" height="1080">
 </section>
 
@@ -255,7 +255,7 @@ page("support.html", "Support", "Help with Nordant: how to play, Nords and purch
 <p>Nords you buy land in your account within seconds. If a purchase ever hasn't arrived (a payment Google Play is still processing, or a phone that went offline mid-purchase), open the game again while you're online and it catches up. Anything else, write to us with your Google Play order number (it starts with GPA, and it's in the email Google sent you) and we'll sort it out. On iPhone or iPad, Restore Purchases on the Get Nords screen checks again; or write to us with the order ID from Apple's receipt email. For a refund, ask through Google Play or <a href="https://reportaproblem.apple.com">Apple</a>; Nords from a refunded purchase are taken back.</p>
 
 <h2>How does the season pass work?</h2>
-<p>Each season lasts about three months and has 50 tiers. Matches earn XP (more for a win), and so do the three daily and three weekly challenges. Free-track rewards are yours as you reach each tier. Get the premium pass with Nords to unlock the premium track too, including every premium reward up to the tier you've already reached.</p>
+<p>Each season lasts about three months and has 50 tiers; Season 1 runs until March 8, 2027. Ranked matches earn the most XP (more for a win), and matches against bots earn some too, up to a daily limit. The three daily and three weekly challenges, played in ranked, earn more. Free-track rewards are yours as you reach each tier. Get the premium pass with Nords to unlock the premium track too, including every premium reward up to the tier you've already reached.</p>
 
 <h2>How does ranked play work?</h2>
 <p>Classic matches you search for are ranked (friends matches and Gun Game aren't). Your first five place you; after that, winning moves you up through the tiers, from Slush to Aurora, and losing moves you down. Leaving a ranked match early counts as a loss. Each new season moves every rank halfway back toward where everyone starts, with three matches to place again.""" + (' The best players this season, and the best ever, are on <a href="/leaderboard">the leaderboard</a>.' if LEADERBOARD else "") + """</p>
